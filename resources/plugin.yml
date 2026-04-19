@@ -1,0 +1,77 @@
+name: MCMMONahue
+version: 3.4.0
+main: com.tuplugin.mcmmonahue.MCMMONahuePlugin
+api-version: '1.20'
+author: MARCE
+description: Plugin RPG estilo mcMMO para Paper/Spigot 1.20.x, en espanol, version 3.4.
+
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  mcmmo:
+    description: Muestra tu progreso general.
+    usage: /mcmmo [gui]
+
+  skills:
+    description: Alias de /skill.
+    usage: /skills
+
+  skill:
+    description: Muestra el detalle de una habilidad.
+    usage: /skill <habilidad>
+
+  ability:
+    description: Activa una habilidad especial.
+    usage: /ability <habilidad-activa>
+
+  daily:
+    description: Muestra o reclama tu mision diaria.
+    usage: /daily [claim]
+
+  party:
+    description: Gestiona tu party.
+    usage: /party <create|invite|join|leave|info|gui>
+
+  prestige:
+    description: Reinicia skills maxeadas para ganar prestigio.
+    usage: /prestige
+
+  mctop:
+    description: Muestra el ranking general o por habilidad.
+    usage: /mctop [habilidad]
+
+  mcmmoadmin:
+    description: Comandos administrativos de MCMMONahue.
+    usage: /mcmmoadmin <addxp|setlevel> <jugador> <habilidad> <cantidad>
+    permission: mcmmonahue.admin
+
+  abilitybook:
+    description: Da un libro de habilidades
+    usage: /abilitybook
+
+  abilitygui:
+    description: Abre la interfaz de selección de libros de habilidades.
+    usage: /abilitygui
+    permission: mcmmonahue.gui
+
+  abilitypreview:
+    description: Muestra un libro de habilidad en modo preview sin entregarlo.
+    usage: /abilitypreview <habilidad>
+    permission: mcmmonahue.preview
+
+  giveabilitybook:
+    description: Da un libro de habilidad específico a un jugador.
+    usage: /giveabilitybook <jugador> <habilidad>
+    permission: mcmmonahue.admin
+
+permissions:
+  mcmmonahue.admin:
+    description: Permite administrar el plugin.
+    default: op
+
+  mcmmonahue.gui:
+    default: true
+
+  mcmmonahue.preview:
+    default: op
