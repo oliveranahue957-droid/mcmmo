@@ -1,0 +1,261 @@
+progression:
+  max-level: 15000
+  base-xp: 150.0
+  linear-per-level: 55.0
+  curve-factor: 6.5
+  milestone-factor: 180.0
+
+gathering:
+  double-drop-chance-per-level: 0.0015
+  max-double-drop-chance: 0.25
+
+combat:
+  damage-bonus-per-level: 0.02
+  max-damage-bonus: 4.0
+
+  # 🪓 HACHAS vs 🗡️ ESPADAS (BALANCE OPCIONAL)
+  sword-damage-multiplier: 1.0
+  axe-damage-multiplier: 1.1
+
+acrobatics:
+  damage-reduction-per-level: 0.015
+  max-reduction: 4.0
+  xp-per-fall: 8.0
+  xp-per-safe-fall: 4.0
+
+fishing:
+  treasure-chance-per-level: 0.001
+  max-treasure-chance: 0.20
+
+scoreboard:
+  enabled: true
+  update-ticks: 40
+  server-name: SkyBlock
+
+daily:
+  target: 25
+  reward-material: EMERALD
+  reward-amount: 4
+  reward-skill-xp: 250.0
+  targets:
+    MINAR: 32
+    PESCAR: 12
+    COMBATIR: 20
+  rewards:
+    MINAR:
+      material: EMERALD
+      amount: 4
+      skill-xp: 280.0
+    PESCAR:
+      material: LAPIS_LAZULI
+      amount: 12
+      skill-xp: 220.0
+    COMBATIR:
+      material: IRON_INGOT
+      amount: 8
+      skill-xp: 300.0
+
+autosave:
+  interval-ticks: 6000
+
+ranks:
+  admin: Admin
+  mod: Mod
+  helper: Helper
+  mvpplus: MVP+
+  mvp: MVP
+  vipplus: VIP+
+  vip: VIP
+  default: Novato
+
+party:
+  enabled: true
+  share-radius: 25.0
+  xp-bonus-per-nearby-member: 0.05
+  max-xp-bonus: 0.25
+
+prestige:
+  xp-multiplier-per-prestige: 0.03
+  max-bonus: 3.0
+  tier-rewards:
+    1:
+      bonus-skill-xp: 500.0
+      items:
+        EXPERIENCE_BOTTLE: 8
+    5:
+      bonus-skill-xp: 1500.0
+      items:
+        DIAMOND: 8
+        EXPERIENCE_BOTTLE: 32
+    10:
+      bonus-skill-xp: 3000.0
+      items:
+        NETHERITE_INGOT: 2
+        TOTEM_OF_UNDYING: 1
+
+milestones:
+  interval: 100
+  reward-orb-exp: 10
+  items:
+    EXPERIENCE_BOTTLE: 2
+    DIAMOND: 1
+
+abilities:
+  skills:
+SUPER_ROMPEDOR:
+  required-level: 25
+  duration-seconds: 12
+  cooldown-seconds: 60
+  chance: 35
+  xp-multiplier: 2.0
+  drop-multiplier: 2.0
+  damage-multiplier: 1.0
+
+TALA_RAPIDA:
+  required-level: 25
+  duration-seconds: 12
+  cooldown-seconds: 60
+  chance: 40
+  xp-multiplier: 2.0
+  drop-multiplier: 2.0
+  damage-multiplier: 1.0
+
+MANOS_VERDES:
+  required-level: 25
+  duration-seconds: 15
+  cooldown-seconds: 70
+  chance: 35
+  xp-multiplier: 2.2
+  drop-multiplier: 2.0
+  damage-multiplier: 1.0
+
+GOLPE_SANGRIENTO:
+  required-level: 25
+  duration-seconds: 10
+  cooldown-seconds: 75
+  chance: 30
+  xp-multiplier: 1.8
+  drop-multiplier: 1.0
+  damage-multiplier: 1.5
+
+TIRO_PRECISO:
+  required-level: 25
+  duration-seconds: 10
+  cooldown-seconds: 75
+  chance: 25
+  xp-multiplier: 1.8
+  drop-multiplier: 1.0
+  damage-multiplier: 1.65
+
+libro:
+abilities:
+  skills:
+    # ⚔ MELEE / COMBAT
+    LIFESTEAL:
+      required-level: 25
+      damage-multiplier: 1.2
+      xp-multiplier: 1.0
+
+    THOR:
+      required-level: 30
+      damage-multiplier: 1.5
+      xp-multiplier: 1.0
+
+    CRITICAL_STRIKE:
+      required-level: 20
+      damage-multiplier: 1.3
+
+    BLEEDING:
+      required-level: 25
+
+    ARMOR_BREAK:
+      required-level: 35
+
+    IGNITION:
+      required-level: 20
+
+    WIND_SLASH:
+      required-level: 40
+
+    EXECUTION:
+      required-level: 45
+
+    # 🏹 RANGED
+    PIERCING_ARROW:
+      required-level: 25
+
+    EXPLOSIVE_ARROW:
+      required-level: 35
+
+    SLOW_ARROW:
+      required-level: 20
+
+    POISON_ARROW:
+      required-level: 25
+
+    KNOCKBACK_SHOT:
+      required-level: 20
+
+    FIRE_ARROW:
+      required-level: 15
+
+    HEADSHOT_MULTIPLIER:
+      required-level: 40
+
+    # 🛡 DEFENSIVE
+    DAMAGE_REDUCTION:
+      required-level: 20
+      damage-multiplier: 0.8
+
+    REGENERATION:
+      required-level: 25
+
+    BLOCK_SHIELD:
+      required-level: 30
+
+    REFLECT_DAMAGE:
+      required-level: 35
+
+    ICE_ARMOR:
+      required-level: 25
+
+    DODGE:
+      required-level: 40
+
+    SECOND_CHANCE:
+      required-level: 50
+
+    # 🔮 UTILITY
+    SPEED_BOOST:
+      required-level: 10
+      xp-multiplier: 1.0
+
+    ADRENALINE:
+      required-level: 25
+      damage-multiplier: 1.2
+
+    XP_MULTIPLIER:
+      required-level: 15
+      xp-multiplier: 2.0
+
+    # 💀 LEGENDARY
+    BLACK_HOLE:
+      required-level: 60
+
+    LIGHTNING_STORM:
+      required-level: 65
+
+    SOUL_DRAIN:
+      required-level: 70
+
+    EXPLOSIVE_STRIKE:
+      required-level: 60
+
+    BOSS_MODE:
+      required-level: 75
+
+    VAMPIRIC_AURA:
+      required-level: 80
+
+    RAGE_MODE:
+      required-level: 65
